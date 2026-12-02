@@ -12,6 +12,8 @@ Kirby Plugin for semantic templates with Handlebars and Mustache
 
 ## Installation
 
+Kirby 6 requires PHP 8.3 or newer; PHP 8.2 is supported with Kirby 5.
+
 - unzip [master.zip](https://github.com/bnomei/kirby-handlebars/archive/master.zip) as folder
   `site/plugins/kirby-handlebars` or
 - `git submodule add https://github.com/bnomei/kirby-handlebars.git site/plugins/kirby-handlebars` or

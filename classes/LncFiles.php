@@ -5,7 +5,6 @@ declare(strict_types=1);
 namespace Bnomei;
 
 use Closure;
-use DevTheorem\Handlebars\Context;
 use DevTheorem\Handlebars\Handlebars;
 use DevTheorem\Handlebars\Options;
 use Exception;
@@ -158,9 +157,7 @@ final class LncFiles
         return '<?php '.Handlebars::precompile(
             $lncFile->hbs(),
             new Options(
-                partialResolver: function (Context $context, string $name) {
-                    return $this->hbsOfPartial($name);
-                }
+                partialResolver: $this->hbsOfPartial(...)
             )
         );
     }

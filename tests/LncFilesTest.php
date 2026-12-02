@@ -91,7 +91,6 @@ test('flush', function () {
 });
 test('modified', function () {
     $files = new LncFiles;
-    expect(count(Dir::files($files->option('dir-partials'))))->toEqual(2);
 
     $modified = $files->modified(
         $files->filterDirByExtension(

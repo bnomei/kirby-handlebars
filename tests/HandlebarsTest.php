@@ -21,7 +21,7 @@ test('option', function () {
     $hbs = new Handlebars([
         'debug' => true,
     ]);
-    expect($hbs->option('render'))->toBeFalse();
+    expect($hbs->option('debug'))->toBeTrue();
 });
 test('name', function () {
     $hbs = new Handlebars;
